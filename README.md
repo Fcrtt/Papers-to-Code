@@ -17,6 +17,7 @@ Welcome! This repository serves as a centralized index and manifesto for my pers
 | Paper | Implementation | Focus Area | Tech Stack | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Discovering Lie Groups with Flow Matching (2025)](https://arxiv.org/abs/2512.20043)** | [**LieFlow**](https://github.com/Fcrtt/lieflow) | Flow Matching / Lie Groups | JAX, Equinox, MLflow | 🏗️ WIP |
+| **[Categorical Flow Matching on Statistical Manifolds (2025)](https://arxiv.org/pdf/2405.16441)** | [**SFM-jax**](https://github.com/Fcrtt/sfm-jax) | Flow Matching / Manifolds | JAX, Equinox, MLflow | 🏗️ WIP |
 
 ---
 
